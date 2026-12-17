@@ -204,7 +204,7 @@ document.addEventListener('fullscreenchange', () => {
 document.addEventListener("DOMContentLoaded", function () {
   const rawPhone = new URLSearchParams(window.location.search).get("p");
 
-  let phoneNumber = "+1-888-352-8430";
+  let phoneNumber = "+1-888-245-1045";
 
   if (rawPhone) {
     const clean = rawPhone.replace(/\D/g, "");
